@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>HTML Form Example</h1>
+    <p>This is an example of an <del> HTML4</del> <ins>HTML5</ins> from containing يحتوي various <mark>input</mark>
+        controls</p>
+
+    <form method="post">
+        <fieldset>
+            <legend>user information</legend>
+            <div>
+                <label for="xx">user name</label>
+                <input id="xx" type="text" name="username">
+            </div>
+            <br>
+
+            <div>
+                <label for="ee">email:</label>
+                <input id="ee" type="email" name="email">
+            </div>
+            <br>
+
+            <div>
+                <label for="pp">password</label>
+                <input id="pp" type="password" name="password">
+            </div>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact information</legend>
+
+            <div>
+                <label for="cc">phone</label>
+                <input id="cc" type="tel" name="phone">
+            </div>
+            <br>
+
+            <div>
+                <label>Message:</label><br>
+                <textarea rows="5" cols="40" name="massage"></textarea>
+            </div>
+            <br>
+
+        </fieldset>
+
+        <!-- Subscription -->
+        <fieldset>
+            <legend>Subscription</legend>
+
+            <div>
+                <label for="aa">Subscribe to newsletter</label>
+                <input id="aa" type="checkbox" name="Subscription" value="Subscription">
+            </div>
+            <br>
+
+            <div>
+                <label for="aa">Subscribe to newsletter</label>
+                <input id="aa" type="checkbox" name="Subscription" value="Subscription">
+            </div>
+
+            
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferred Language</legend>
+
+            <div>
+                <label for="nn">Preferred Language</label>
+                <select name="language" id="nn">
+                    <option>English</option>
+                    <option>Spanish</option>
+                    <option>French</option>
+                    <option>German</option>
+                </select>
+            </div>
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <legend>feedback</legend>
+
+            <div>
+                <label for="ll">Rate our service:</label>
+                <input id="ll" type="range" min="1" max="10" name="feedback">
+            </div>
+            <br>
+        </fieldset>
+
+        <input type="submit">
+        <input type="reset">
+    </form>
+</body>
+
+</html>
